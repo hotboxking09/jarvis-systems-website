@@ -48,3 +48,11 @@ hosted webfont.
 This file is an inventory, not a substitute for the licence notices that must
 accompany redistributed third-party software in any future operating-system
 release. No operating-system software is distributed by this website.
+
+## Nova browser console
+
+The Nova account includes a browser-side xterm.js terminal (6.0.0,
+MIT) and a WebAssembly client built with Go 1.27.4 and Go modules
+golang.org/x/crypto v0.59.0 and golang.org/x/sys v0.50.0 (BSD-style).
+The redistributable notices accompany the binary and browser assets
+in `assets/nova-console/LICENSE-*.txt`.
