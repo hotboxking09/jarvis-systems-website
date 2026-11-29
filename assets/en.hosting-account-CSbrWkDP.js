@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-ByaQ0wya.js";import{t}from"./NovaAccount-B6OnIxgg.js";var n=e(),r=()=>(0,n.jsx)(t,{lang:`en`});export{r as component};
