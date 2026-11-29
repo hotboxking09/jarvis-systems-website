@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-ByaQ0wya.js";import{t}from"./ConsolePage-BKf_1b9u.js";var n=e(),r=()=>(0,n.jsx)(t,{lang:`de`});export{r as component};
