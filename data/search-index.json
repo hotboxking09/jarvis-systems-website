@@ -260,6 +260,48 @@
   },
   {
     "kind": "Seite",
+    "title": "Preise im Überblick",
+    "url": "/preise/",
+    "summary": "IT-Hilfe, Websites und Hosting.",
+    "text": "Preise im Überblick IT-Hilfe, Websites und Hosting."
+  },
+  {
+    "kind": "Seite",
+    "title": "Kontakt",
+    "url": "/kontakt/",
+    "summary": "Für IT-Hilfe, Websites und individuelle Anfragen.",
+    "text": "Kontakt Für IT-Hilfe, Websites und individuelle Anfragen."
+  },
+  {
+    "kind": "Seite",
+    "title": "Kundenhilfe",
+    "url": "/kundenhilfe/",
+    "summary": "Hilfe zu Hosting-Buchungen und bestehenden Diensten.",
+    "text": "Kundenhilfe Hilfe zu Hosting-Buchungen und bestehenden Diensten."
+  },
+  {
+    "kind": "Seite",
+    "title": "Prices",
+    "url": "/en/prices/",
+    "summary": "Compare IT help, websites and hosting.",
+    "text": "Prices Compare IT help, websites and hosting."
+  },
+  {
+    "kind": "Seite",
+    "title": "Contact",
+    "url": "/en/contact/",
+    "summary": "Enquiries for IT help, websites and hosting.",
+    "text": "Contact Enquiries for IT help, websites and hosting."
+  },
+  {
+    "kind": "Seite",
+    "title": "Customer help",
+    "url": "/en/customer-help/",
+    "summary": "Get help with current hosting and bookings.",
+    "text": "Customer help Get help with current hosting and bookings."
+  },
+  {
+    "kind": "Seite",
     "title": "JARVIS Shop – Websites, Hosting & Bots",
     "url": "/shop/",
     "summary": "Website-Check, Website-Erstellung, Website-Pflege, Bot-Entwicklung und Discord-/Telegram-Bot-Hosting.",
