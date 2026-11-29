@@ -1,11 +1,11 @@
 {
   "counts": {
     "by_type_24h": {
-      "connection": 2,
-      "disconnect": 2
+      "connection": 1,
+      "disconnect": 1
     },
-    "direct_events_24h": 4,
-    "direct_events_7d": 490
+    "direct_events_24h": 2,
+    "direct_events_7d": 478
   },
   "events": [
     {
@@ -35,34 +35,6 @@
       "time_window": "2026-11-28T00:40:00.000Z",
       "type": "disconnect",
       "verified_direct_sensor_event": true
-    },
-    {
-      "asn": null,
-      "count": 1,
-      "country": null,
-      "host_compromised": false,
-      "label": "SESSION OPENED",
-      "outcome": "observed",
-      "position": null,
-      "severity": "low",
-      "source_alias": "SRC-BCC9F52AFC39",
-      "time_window": "2026-11-28T00:00:00.000Z",
-      "type": "connection",
-      "verified_direct_sensor_event": true
-    },
-    {
-      "asn": null,
-      "count": 1,
-      "country": null,
-      "host_compromised": false,
-      "label": "SESSION CLOSED",
-      "outcome": "session_closed",
-      "position": null,
-      "severity": "info",
-      "source_alias": "SRC-BCC9F52AFC39",
-      "time_window": "2026-11-28T00:00:00.000Z",
-      "type": "disconnect",
-      "verified_direct_sensor_event": true
     }
   ],
   "host_compromise_claim": false,
@@ -76,7 +48,7 @@
     "state_at_update": "offline"
   },
   "source": "https://jarvis-threat-observatory.jarvis-system-live.workers.dev/v1/public/attacks",
-  "source_fingerprint": "407b06175f64d26c0670bc02bfa2ba0cf3865866dacfc51a66d825e2eb3950ef",
-  "updated_at": "2026-11-28T18:55:25Z",
+  "source_fingerprint": "dfa513ba64d5af0b1024ec4be87dc53f1c5a58311e82f3c9ce6dda829240849a",
+  "updated_at": "2026-11-29T00:35:41Z",
   "window": "rolling-24h-events-with-7d-total"
 }
