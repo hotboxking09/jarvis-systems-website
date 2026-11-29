@@ -1,42 +1,10 @@
 {
   "counts": {
-    "by_type_24h": {
-      "connection": 1,
-      "disconnect": 1
-    },
-    "direct_events_24h": 2,
-    "direct_events_7d": 478
+    "by_type_24h": {},
+    "direct_events_24h": 0,
+    "direct_events_7d": 456
   },
-  "events": [
-    {
-      "asn": null,
-      "count": 1,
-      "country": null,
-      "host_compromised": false,
-      "label": "SESSION OPENED",
-      "outcome": "observed",
-      "position": null,
-      "severity": "low",
-      "source_alias": "SRC-2B08F5B60AFF",
-      "time_window": "2026-11-28T00:40:00.000Z",
-      "type": "connection",
-      "verified_direct_sensor_event": true
-    },
-    {
-      "asn": null,
-      "count": 1,
-      "country": null,
-      "host_compromised": false,
-      "label": "SESSION CLOSED",
-      "outcome": "session_closed",
-      "position": null,
-      "severity": "info",
-      "source_alias": "SRC-2B08F5B60AFF",
-      "time_window": "2026-11-28T00:40:00.000Z",
-      "type": "disconnect",
-      "verified_direct_sensor_event": true
-    }
-  ],
+  "events": [],
   "host_compromise_claim": false,
   "identity_warning": "A network source alias is not a person identity.",
   "last_direct_event": "2026-11-28T00:41:49.000Z",
@@ -48,7 +16,7 @@
     "state_at_update": "offline"
   },
   "source": "https://jarvis-threat-observatory.jarvis-system-live.workers.dev/v1/public/attacks",
-  "source_fingerprint": "dfa513ba64d5af0b1024ec4be87dc53f1c5a58311e82f3c9ce6dda829240849a",
-  "updated_at": "2026-11-29T00:35:41Z",
+  "source_fingerprint": "96742fba5602c9da355bb8a41ed5c84f99ae7d975c81095335d621b2e2d27449",
+  "updated_at": "2026-11-29T08:43:54Z",
   "window": "rolling-24h-events-with-7d-total"
 }
