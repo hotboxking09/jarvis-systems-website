@@ -1,0 +1,1 @@
+import{l as e,r as t,t as n}from"./store-B2GZreaS.js";async function r(r){try{return{state:`signed-in`,account:await e(`/account`,t,void 0,r)}}catch(e){if(e instanceof n&&e.status===401)return{state:`signed-out`};throw e}}export{r as t};
