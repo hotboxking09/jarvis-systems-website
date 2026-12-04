@@ -2,7 +2,7 @@
   "counts": {
     "by_type_24h": {},
     "direct_events_24h": 0,
-    "direct_events_7d": 129
+    "direct_events_7d": 36
   },
   "events": [],
   "host_compromise_claim": false,
@@ -16,7 +16,7 @@
     "state_at_update": "offline"
   },
   "source": "https://jarvis-threat-observatory.jarvis-system-live.workers.dev/v1/public/attacks",
-  "source_fingerprint": "b3b33cbcf88508c8cce4713018199498e201b7d8b401ce42ef2454c30c4280ed",
-  "updated_at": "2026-12-03T11:32:48Z",
+  "source_fingerprint": "37da089ce2e5494cc35336d304720795ec780bd164828d0ff90f4e9d8d29edf2",
+  "updated_at": "2026-12-04T07:54:11Z",
   "window": "rolling-24h-events-with-7d-total"
 }
