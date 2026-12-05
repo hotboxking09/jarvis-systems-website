@@ -2,12 +2,12 @@
   "counts": {
     "by_type_24h": {},
     "direct_events_24h": 0,
-    "direct_events_7d": 4
+    "direct_events_7d": 0
   },
   "events": [],
   "host_compromise_claim": false,
   "identity_warning": "A network source alias is not a person identity.",
-  "last_direct_event": "2026-11-28T00:41:49.000Z",
+  "last_direct_event": null,
   "privacy": "daily-rotating-source-aliases-no-raw-identifiers",
   "schema": 1,
   "sensor": {
@@ -16,7 +16,7 @@
     "state_at_update": "offline"
   },
   "source": "https://jarvis-threat-observatory.jarvis-system-live.workers.dev/v1/public/attacks",
-  "source_fingerprint": "662e75dc8ee145a2c2ab2f092949f99d80f47bf03643465b238ed0e647ddc3d5",
-  "updated_at": "2026-12-04T23:54:37Z",
+  "source_fingerprint": "a5d3bd6d19dad75b016e01439325e75c1b8d0cf005319a4260cc2da2290628dc",
+  "updated_at": "2026-12-05T07:42:13Z",
   "window": "rolling-24h-events-with-7d-total"
 }
